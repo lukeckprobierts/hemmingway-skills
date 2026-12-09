@@ -70,6 +70,13 @@ python3 skills/use-hemmingway/scripts/hemmingway.py --help
 To call the API from your own code, see [api.md](skills/use-hemmingway/api.md) and the
 [API docs](https://hemmingway.io/docs/).
 
+## Free Online Tools & Guides
+
+- [LLM Speed Test](https://cloud.hemmingway.io/tools/speed-test/) — Measure live TTFT and tokens/sec across models and providers
+- [Prompt Caching Calculator](https://cloud.hemmingway.io/tools/prompt-caching-calculator/) — Estimate cached vs. uncached token savings for long-context workloads
+- [LLM Throughput Calculator](https://cloud.hemmingway.io/tools/llm-throughput-calculator/) — Model concurrency, latency, and token throughput budgets
+- [Inference Benchmarks](https://cloud.hemmingway.io/benchmarks/) — Live speed and latency benchmarks across hosted models
+
 ## Licence
 
 The skill is MIT. Hemmingway-1's weights are separate: open weights under CC BY-NC 4.0 on
